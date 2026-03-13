@@ -1,0 +1,15 @@
+[
+  {
+    "nazwa": "pelne_naslonecznienie",
+    "mnoznik_poziomu_naslonecznienia": 1.0
+  },
+  {
+    "nazwa": "czesciowe_zacienienie",
+    "mnoznik_poziomu_naslonecznienia": 0.75,
+    "nadpisania_zacienienia": {
+      "M0004": 0.55,
+      "M0008": 0.45,
+      "M0012": 0.6
+    }
+  }
+]

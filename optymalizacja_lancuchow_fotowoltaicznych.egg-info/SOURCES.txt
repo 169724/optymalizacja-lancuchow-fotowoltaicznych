@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+optymalizacja_lancuchow_fotowoltaicznych.egg-info/PKG-INFO
+optymalizacja_lancuchow_fotowoltaicznych.egg-info/SOURCES.txt
+optymalizacja_lancuchow_fotowoltaicznych.egg-info/dependency_links.txt
+optymalizacja_lancuchow_fotowoltaicznych.egg-info/entry_points.txt
+optymalizacja_lancuchow_fotowoltaicznych.egg-info/requires.txt
+optymalizacja_lancuchow_fotowoltaicznych.egg-info/top_level.txt
+src/__init__.py
+src/cli.py
+src/data_io.py
+src/module_model.py
+src/optimizers.py
+src/reporting.py
+src/string_simulation.py
+tests/test_core.py
